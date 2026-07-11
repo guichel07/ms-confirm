@@ -25,7 +25,7 @@ export class Confirm {
         : `${interfaceRender.articles} produits`;
 
     this.el.innerHTML = `
-      <div id="confirm-screen" style="display: flex;">
+      <div id="confirm-screen">
         <div class="stamp lg" id="confirm-stamp"></div>
         <h2>Vente confirmée !</h2>
         <div class="desc">Transaction enregistrée avec succès</div>
