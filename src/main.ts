@@ -12,4 +12,7 @@ confirm.render({
   onNewSale: () => {
     console.log('nouvelle vente');
   },
+  OnClickRecu: () => {
+
+  }
 });

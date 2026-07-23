@@ -5,6 +5,7 @@ export interface RenderInterfaceConfirm {
   articles: number;
   dailyTotal: number;
   onNewSale: () => void;
+  onClickRecu?: () => void;
 }
 
 export class Confirm {
@@ -56,6 +57,9 @@ export class Confirm {
 
     this.el.querySelector('#btn-new-sale')?.addEventListener('click', () => {
       interfaceRender.onNewSale();
+    });
+    this.el.querySelector('#btn-receipt')?.addEventListener('click', () => {
+      interfaceRender.onClickRecu?.();
     });
   }
 }
