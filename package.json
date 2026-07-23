@@ -1,7 +1,7 @@
 {
   "name": "tek-ms-confirm",
   "private": false,
-  "version": "v1.0.6",
+  "version": "v1.0.7",
   "type": "module",
   "main": "./dist/ms-confirm.js",
   "module": "./dist/ms-confirm.js",

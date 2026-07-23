@@ -11,8 +11,5 @@ confirm.render({
   dailyTotal: 55000,
   onNewSale: () => {
     console.log('nouvelle vente');
-  },
-  OnClickRecu: () => {
-
   }
 });
